@@ -1,0 +1,40 @@
+# Backend processor for BibLaTeX
+brew "biber"
+# GitHub command-line tool
+brew "gh"
+# Improved top (interactive process viewer)
+brew "htop"
+# Julia installer and version multiplexer
+brew "juliaup"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Full TeX Live distribution with GUI applications
+cask "mactex"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Music streaming service
+cask "spotify"
+# Open-source code editor
+cask "visual-studio-code"
+vscode "anthropic.claude-code"
+vscode "james-yu.latex-workshop"
+vscode "ltex-plus.vscode-ltex-plus"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-toolsai.jupyter"
+vscode "ms-toolsai.jupyter-keymap"
+vscode "ms-toolsai.jupyter-renderers"
+vscode "ms-toolsai.vscode-jupyter-cell-tags"
+vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "ms-vscode.makefile-tools"
+vscode "pkief.material-icon-theme"

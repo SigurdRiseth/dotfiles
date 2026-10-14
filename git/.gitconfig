@@ -1,0 +1,13 @@
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+	allowedSignersFile = ~/.config/git/allowed_signers
+[commit]
+	gpgsign = true
+[user]
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOidB4IHGGN7NmlGXudLYA5+EjMczb7Mg2fzAijof/Ss
+	name = Sigurd Riseth
+	email = sigurd.riseth@gmail.com
+[include]
+	path = ~/.gitconfig.local
