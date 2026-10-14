@@ -3,6 +3,7 @@
   "agentPushNotifEnabled": true,
   "tui": "fullscreen",
   "attribution": {
-    "commit": ""
+    "commit": "",
+    "pr":     ""
   }
 }
