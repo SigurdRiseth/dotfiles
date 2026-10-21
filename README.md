@@ -4,14 +4,15 @@ This repository contains my personal configuration files (dotfiles) for MacOS us
 
 Each top-level directory is a stow package that mirrors paths relative to `~`:
 
-| Package  | Contents                                                        |
-| -------- | --------------------------------------------------------------- |
-| `zsh`    | `.zshrc`, `.zprofile`                                           |
+| Package  | Contents                                                          |
+| -------- | ----------------------------------------------------------------- |
+| `zsh`    | `.zshrc`, `.zprofile`                                             |
 | `git`    | `.gitconfig`, `.config/git/ignore`, `.config/git/allowed_signers` |
-| `ssh`    | `.ssh/config` (1Password SSH agent)                             |
-| `claude` | `.claude/settings.json`                                         |
-| `gh`     | `.config/gh/config.yml`                                         |
-| `vscode` | VS Code `settings.json` and `keybindings.json`                  |
+| `ssh`    | `.ssh/config` (1Password SSH agent)                               |
+| `claude` | `.claude/settings.json`                                           |
+| `gh`     | `.config/gh/config.yml`                                           |
+| `vscode` | VS Code `settings.json` and `keybindings.json`                    |
+| `vim`    | `.vimrc`                                                          |
 
 `Brewfile` lists Homebrew formulae, casks and VS Code extensions.
 
