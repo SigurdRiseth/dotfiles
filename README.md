@@ -11,7 +11,6 @@ Each top-level directory is a stow package that mirrors paths relative to `~`:
 | `ssh`    | `.ssh/config` (1Password SSH agent)                               |
 | `claude` | `.claude/settings.json`                                           |
 | `gh`     | `.config/gh/config.yml`                                           |
-| `vscode` | VS Code `settings.json` and `keybindings.json`                    |
 | `vim`    | `.vimrc`                                                          |
 
 `Brewfile` lists Homebrew formulae, casks and VS Code extensions.
