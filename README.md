@@ -21,7 +21,7 @@ Each top-level directory is a stow package that mirrors paths relative to `~`:
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url> ~/.dotfiles
+git clone git@github.com:SigurdRiseth/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
 ```
 
