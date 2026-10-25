@@ -1,3 +1,5 @@
+" Vim options file
+
 set number
 set relativenumber
 

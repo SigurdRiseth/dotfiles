@@ -1,3 +1,5 @@
+" Vim Language Server Protocol (LSP) file
+
 " Enable diagnostics highlighting
 let lspOpts = #{autoHighlightDiags: v:true}
 autocmd User LspSetup call LspOptionsSet(lspOpts)

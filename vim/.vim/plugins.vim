@@ -1,3 +1,5 @@
+" Vim plugins file with a custom function for plugin management
+
 let s:plugin_dir = expand('~/.vim/plugged')
 
 function! s:ensure(repo)
