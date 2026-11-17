@@ -29,7 +29,7 @@ nnoremap <leader>nd :LspDiag next \| LspDiag current<CR>
 nnoremap <leader>pd :LspDiag prev \| LspDiag current<CR>
 inoremap <silent> <C-Space> <C-x><C-o>
 
-nnoremap <leader>f :LspFormat<CR>
+nnoremap <leader>lf :LspFormat<CR>
 nnoremap <leader>ca :LspCodeAction<CR>
 nnoremap <leader>rn :LspRename<CR>
 
