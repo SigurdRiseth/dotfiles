@@ -6,7 +6,11 @@ return {
 	    settings = {
 		basedpyright = {
 		    disableOrganizeImports = true,
-		    analysis = { typeCheckingMode = 'standard' },
+		    analysis = {
+			typeCheckingMode = 'standard',
+			autoSearchPaths = true,
+			useLibraryCodeForTypes = true,
+		    },
 		},
 	    },
 	})
@@ -22,8 +26,10 @@ return {
 		    client.server_capabilities.hoverProvider = false
 		end
 
+		-- Popup comes from 'autocomplete'; this makes <C-y> apply side
+		-- effects like auto-imports
 		if client:supports_method('textDocument/completion') then
-		    vim.lsp.completion.enable(true, client.id, args.buf, { autotrigger = true })
+		    vim.lsp.completion.enable(true, client.id, args.buf)
 		end
 	    end,
 	})

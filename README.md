@@ -12,6 +12,7 @@ Each top-level directory is a stow package that mirrors paths relative to `~`:
 | `claude` | `.claude/settings.json`                                           |
 | `gh`     | `.config/gh/config.yml`                                           |
 | `vim`    | `.vimrc`                                                          |
+| `ghostty` | `.config/ghostty/config.ghostty`                                 |
 
 `Brewfile` lists Homebrew formulae, casks and VS Code extensions.
 
