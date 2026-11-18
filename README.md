@@ -20,8 +20,8 @@ Each top-level directory is a stow package that mirrors paths relative to `~`:
 ### 1. Clone the repository
 
 ```bash
-git clone git@github.com:SigurdRiseth/dotfiles.git ~/.dotfiles
-cd ~/.dotfiles
+git clone git@github.com:SigurdRiseth/dotfiles.git ~/code/dotfiles
+cd ~/code/dotfiles
 ```
 
 ### 2. Install packages
@@ -55,7 +55,7 @@ stow --adopt <pkg>
 ## Updating the Brewfile
 
 ```bash
-brew bundle dump --force --file=~/.dotfiles/Brewfile
+brew bundle dump --force --file=~/code/dotfiles/Brewfile
 ```
 
 ## Machine-specific settings and secrets
