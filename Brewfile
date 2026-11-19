@@ -28,6 +28,8 @@ brew "uv"
 cask "1password"
 # Command-line interface for 1Password
 cask "1password-cli"
+# Web browser focusing on privacy
+cask "brave-browser"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
