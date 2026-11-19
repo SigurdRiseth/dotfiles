@@ -40,6 +40,8 @@ cask "ghostty"
 cask "mactex"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# PDF reader and note-taking application
+cask "skim"
 # Music streaming service
 cask "spotify"
 # Open-source code editor
