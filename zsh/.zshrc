@@ -1,6 +1,9 @@
 # Prompt
 export PROMPT='%1~ %# '
 
+# Use emacs keybindings even though EDITOR is nvim
+bindkey -e
+
 # Aliases
 alias venv="source .venv/bin/activate"
 

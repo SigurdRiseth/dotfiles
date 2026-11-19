@@ -46,6 +46,8 @@ cask "skim"
 cask "spotify"
 # Open-source code editor
 cask "visual-studio-code"
+# Collect, organise, cite, and share research sources
+cask "zotero"
 vscode "anthropic.claude-code"
 vscode "james-yu.latex-workshop"
 vscode "ltex-plus.vscode-ltex-plus"
