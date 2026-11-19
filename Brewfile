@@ -36,8 +36,8 @@ cask "claude"
 cask "claude-code"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Full TeX Live distribution with GUI applications
-cask "mactex"
+# Full TeX Live distribution without GUI applications
+cask "mactex-no-gui"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # PDF reader and note-taking application
