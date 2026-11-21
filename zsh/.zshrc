@@ -7,7 +7,7 @@ bindkey -e
 # Aliases
 alias venv="source .venv/bin/activate"
 alias ..="cd .."
-alias ..."cd ../.."
+alias ...="cd ../.."
 
 # Completion
 autoload -Uz compinit 
