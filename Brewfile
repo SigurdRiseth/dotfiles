@@ -40,6 +40,8 @@ cask "ghostty"
 cask "mactex-no-gui"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Instant messaging application focusing on security
+cask "signal"
 # PDF reader and note-taking application
 cask "skim"
 # Music streaming service
