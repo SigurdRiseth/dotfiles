@@ -1,2 +1,13 @@
-vim.opt_local.colorcolumn = '88'
-vim.opt_local.textwidth = 88
+-- after/ftplugin/python.lua
+
+local opt = vim.opt_local
+
+-- Indentation
+opt.expandtab = true
+opt.shiftwidth = 4
+opt.expandtab = 4
+opt.tabstop = 4
+
+-- Formatting
+opt.colorcolumn = '88'
+opt.textwidth = 88
