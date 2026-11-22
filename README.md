@@ -4,15 +4,16 @@ This repository contains my personal configuration files (dotfiles) for MacOS us
 
 Each top-level directory is a stow package that mirrors paths relative to `~`:
 
-| Package  | Contents                                                          |
-| -------- | ----------------------------------------------------------------- |
-| `zsh`    | `.zshrc`, `.zprofile`                                             |
-| `git`    | `.gitconfig`, `.config/git/ignore`, `.config/git/allowed_signers` |
-| `ssh`    | `.ssh/config` (1Password SSH agent)                               |
-| `claude` | `.claude/settings.json`                                           |
-| `gh`     | `.config/gh/config.yml`                                           |
-| `vim`    | `.vimrc`                                                          |
-| `ghostty` | `.config/ghostty/config.ghostty`                                 |
+| Package   | Contents                                                          |
+| --------- | ----------------------------------------------------------------- |
+| `zsh`     | `.zshrc`, `.zprofile`                                             |
+| `git`     | `.gitconfig`, `.config/git/ignore`, `.config/git/allowed_signers` |
+| `ssh`     | `.ssh/config` (1Password SSH agent)                               |
+| `claude`  | `.claude/settings.json`                                           |
+| `gh`      | `.config/gh/config.yml`                                           |
+| `vim`     | `.vimrc`                                                          |
+| `nvim`    | `.config/nvim/` (lazy.nvim, LSP, Treesitter, VimTeX)              |
+| `ghostty` | `.config/ghostty/config.ghostty`                                  |
 
 `Brewfile` lists Homebrew formulae, casks and VS Code extensions.
 
@@ -44,6 +45,18 @@ etc. out of the repo).
 If a target file already exists, `stow --adopt <package>` moves it into the repo
 and links it; check `git diff` afterwards, since the live file overwrites the
 repo version.
+
+## Updating after a pull
+
+```bash
+git pull
+stow -n -v -R */   # dry run: preview links to add/remove
+stow -R */         # restow: links new files, prunes links to deleted ones
+brew bundle        # install anything new in the Brewfile
+```
+
+Editing an already-linked file needs no restow, since the link points into the repo.
+Restowing is only needed when files are added, removed or renamed.
 
 ## Adding a new config
 
