@@ -15,7 +15,7 @@ Each top-level directory is a stow package that mirrors paths relative to `~`:
 | `nvim`    | `.config/nvim/` (lazy.nvim, LSP, Treesitter, VimTeX)              |
 | `ghostty` | `.config/ghostty/config.ghostty`                                  |
 
-`Brewfile` lists Homebrew formulae, casks and VS Code extensions.
+`Brewfile` lists Homebrew formulae, casks and uv tools.
 
 ## Setup
 
