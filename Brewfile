@@ -10,6 +10,8 @@ brew "gh"
 brew "htop"
 # Julia installer and version multiplexer
 brew "juliaup"
+# LLVM's OpenMP runtime library
+brew "libomp"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Open-source, cross-platform JavaScript runtime environment
@@ -46,7 +48,22 @@ cask "signal"
 cask "skim"
 # Music streaming service
 cask "spotify"
+# Open-source code editor
+cask "visual-studio-code"
 # Collect, organise, cite, and share research sources
 cask "zotero"
+vscode "charliermarsh.ruff"
+vscode "james-yu.latex-workshop"
+vscode "ltex-plus.vscode-ltex-plus"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-toolsai.jupyter"
+vscode "ms-toolsai.jupyter-keymap"
+vscode "ms-toolsai.jupyter-renderers"
+vscode "ms-toolsai.vscode-jupyter-cell-tags"
+vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "pkief.material-icon-theme"
 uv "basedpyright"
 uv "ruff"
