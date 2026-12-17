@@ -17,6 +17,8 @@ return {
 
 	    npairs.setup({
 		check_ts = true, -- use treesitter to avoid pairing inside strings/comments
+		-- Default minus %$, so { pairs inside $|$ in TeX
+		ignored_next_char = [=[[%w%%%'%[%"%.%`]]=],
 	    })
 
 	    -- ' and ` are apostrophes and ``quotes'' in TeX, not pairs
