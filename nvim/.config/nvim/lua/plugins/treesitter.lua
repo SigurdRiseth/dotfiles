@@ -6,6 +6,7 @@ return {
 	local parsers = {
 	    "lua",
 	    "python",
+	    "rust",
 	    "toml",
 	    "markdown",
 	    "markdown_inline",

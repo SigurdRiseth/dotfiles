@@ -24,7 +24,8 @@ return {
 	    -- ' and ` are apostrophes and ``quotes'' in TeX, not pairs
 	    for _, char in ipairs({ "'", '`' }) do
 		for _, rule in ipairs(npairs.get_rules(char)) do
-		    rule.not_filetypes = { 'tex' }
+		    -- Extend, so built-in exclusions (e.g. ' in Rust) are kept
+		    rule.not_filetypes = vim.list_extend(rule.not_filetypes or {}, { 'tex' })
 		end
 	    end
 

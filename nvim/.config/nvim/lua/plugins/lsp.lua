@@ -14,7 +14,15 @@ return {
 		},
 	    },
 	})
-	vim.lsp.enable({ 'basedpyright', 'ruff' })
+	-- rust-analyzer: types, hover, completion, rustfmt. clippy: lint on save
+	vim.lsp.config('rust_analyzer', {
+	    settings = {
+		['rust-analyzer'] = {
+		    check = { command = 'clippy' }
+		},
+	    },
+	})
+	vim.lsp.enable({ 'basedpyright', 'ruff', 'rust_analyzer' })
 
 	vim.api.nvim_create_autocmd('LspAttach', {
 	    callback = function(args)
@@ -34,11 +42,15 @@ return {
 	    end,
 	})
 
-	-- Format Python with ruff on save
+	-- Format on save
+	local formatters = { python = 'ruff', rust = 'rust_analyzer' }
 	vim.api.nvim_create_autocmd('BufWritePre', {
-	    pattern = '*.py',
+	    pattern = { '*.py', '*.rs' },
 	    callback = function(args)
-		vim.lsp.buf.format({ bufnr = args.buf, name = 'ruff' })
+		local name = formatters[vim.bo[args.buf].filetype]
+		if name then
+		    vim.lsp.buf.format({ bufnr = args.buf, name = name })
+		end
 	    end,
 	})
     end
